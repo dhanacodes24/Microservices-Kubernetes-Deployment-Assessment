@@ -25,7 +25,7 @@ https://github.com/dhanacodes24/Microservices-Task (folder `Microservices/`).
 ```
 
 Microservices-Kubernetes-Deployment-Assessment/
-├├── LICENSE
+├── LICENSE
 ├── Microservices
 │   ├── docker-compose.yml
 │   ├── gateway-service
