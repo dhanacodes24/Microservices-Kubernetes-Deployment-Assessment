@@ -18,6 +18,57 @@ https://github.com/dhanacodes24/Microservices-Task (folder `Microservices/`).
 - The gateway calls the other services by Kubernetes service name (`http://user-service:3000`, `http://product-service:3001`, `http://order-service:3002`), so the Service names must stay exactly as defined here (cluster DNS service discovery).
 - Every Deployment has resource requests/limits, environment variables, liveness and readiness probes (`/health`), and `app: <name>` labels and selectors.
 
+
+
+## Repo structure
+
+```
+
+Microservices-Kubernetes-Deployment-Assessment/
+├── LICENSE
+├── Microservices
+│   ├── docker-compose.yml
+│   ├── gateway-service
+│   │   ├── Dockerfile
+│   │   ├── app.js
+│   │   └── package.json
+│   ├── order-service
+│   │   ├── Dockerfile
+│   │   ├── app.js
+│   │   └── package.json
+│   ├── product-service
+│   │   ├── Dockerfile
+│   │   ├── app.js
+│   │   └── package.json
+│   └── user-service
+│       ├── Dockerfile
+│       ├── app.js
+│       └── package.json
+├── README.md
+├── screenshots
+│   └── screenshots.pdf
+└── submission
+    ├── deployments
+    │   ├── gateway-service.yaml
+    │   ├── order-service.yaml
+    │   ├── product-service.yaml
+    │   └── user-service.yaml
+    ├── ingress
+    │   └── ingress.yaml
+    ├── screenshots
+    │   ├── README.md
+    │   ├── logs.png
+    │   ├── pods.png
+    │   └── service-test.png
+    └── services
+        ├── gateway-service.yaml
+        ├── order-service.yaml
+        ├── product-service.yaml
+        └── user-service.yaml
+
+
+```
+
 ## Submission structure
 
 ```
